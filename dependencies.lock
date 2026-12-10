@@ -14,7 +14,7 @@ OPUS_REPO="https://github.com/xiph/opus.git"
 OPUS_TAG="v1.6.1"
 
 LAME_REPO="https://github.com/enzo1982/lame.git"
-LAME_TAG="RELEASE__4_0"
+LAME_TAG="RELEASE__4_1"
 
 LIBVPX_REPO="https://github.com/webmproject/libvpx.git"
 LIBVPX_TAG="v1.17.0"
